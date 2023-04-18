@@ -10,11 +10,17 @@ A protocol is created, maintained, developed, and governed by an individual or "
 
 ## What types of protocols are there?
 
-**Information Sourcing**
-This protocol type specifies by what rules the provenance of information must be identified and traced.
+### Information Sourcing
+This protocol type specifies by what rules users are asked to trace the provenance of information.
 
-**Content Integrity**
-This protocol type specifies by what rules posted content has to abide by.
+[Learn more]()
 
-**Participation Protocols**
+### Content Integrity
+This protocol type specifies by what rules are asked to adhere to when posting content.
+
+[Learn more]()
+
+### Participation Protocols
 This protocol type specifies by what rules users have to abide by when interacting with other users.
+
+[Learn more]()

@@ -20,7 +20,7 @@ This protocol type specifies what rules users are asked to adhere to when postin
 
 [Learn more]()
 
-### Participation Protocols
+### Participation
 This protocol type specifies by what rules users have to abide by when interacting with other users.
 
 [Learn more]()

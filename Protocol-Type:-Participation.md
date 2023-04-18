@@ -30,7 +30,7 @@ Examples of this protocol type could be:
     - +1 protocol: CONVENER is notified and sole responder to commendations
   - Disallowed
     - Whatever [[CONVENER]] flags as offensive
-    - Reporting protocol: CONVENER is notified and sole responder to infractions
+    - Reporting protocol: [[CONVENER]] is notified and sole responder to infractions
 - Explicit Approval for Visiblity
   - Posts become visible only after [[CONVENER / USER / GROUP]] approves them.
 - Submit to Fascist Dictator 1.0

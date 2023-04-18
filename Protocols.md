@@ -16,7 +16,7 @@ This protocol type specifies by what rules users are asked to trace the provenan
 [Learn more]()
 
 ### Content Integrity
-This protocol type specifies by what rules are asked to adhere to when posting content.
+This protocol type specifies what rules users are asked to adhere to when posting content.
 
 [Learn more]()
 

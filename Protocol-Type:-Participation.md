@@ -1,0 +1,46 @@
+This protocol type specifies by what rules users have to abide by when interacting with other users.
+
+Examples of this protocol type could be:
+- Libertarian Free-for-All 0.0
+  - (no reportable or commendable behaviors)
+- Civility 1.2.34
+  - Encouraged (commendable contribution)
+    - Enhance the Inquiry
+    - Steel-manning
+    - +1 Protocol: Any plused report raises plus count (unreviewed)
+  - Disallowed (reportable offense)
+    - Foul Language per [[Banned Words List 7.5]]
+    - Hate speech
+    - Name calling (e.g. Nazi/Hitler...)
+    - Ad Hominem attack
+    - Spam (response rate limited to x per day)
+    - Reporting protocol: 3 confirmations of infraction
+- Wokefulness 2.3
+  - Encouraged
+    - PC language du jour
+    - Cancelling/Blocking non-PC-language users
+  - Disallowed
+    - Hate Speech
+    - Misgendered Pronouns
+    - Deadnaming
+    - Racial Slurs (per list X?)
+- Convenient Dictator (convener/host/author of the yarn)
+  - Encouraged
+    - Whatever [[CONVENER]] commends
+    - +1 protocol: CONVENER is notified and sole responder to commendations
+  - Disallowed
+    - Whatever [[CONVENER]] flags as offensive
+    - Reporting protocol: CONVENER is notified and sole responder to infractions
+- Explicit Approval for Visiblity
+  - Posts become visible only after [[CONVENER / USER / GROUP]] approves them.
+- Submit to Fascist Dictator 1.0
+  - Encouraged
+    - Whatever [[USER]] commends
+  - Disallowed
+    - Whatever [[USER]] flags as offensive
+- 1337 5p34k
+  - Encouraged
+    - Creative leet substitutions
+  - Disallowed
+    - Drab vanilla text
+- 
